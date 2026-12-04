@@ -104,6 +104,10 @@
     "17997823352782227": {
       "newMediaId": "18139743055734338",
       "postedAt": "2026-12-04T04:36:31.006Z"
+    },
+    "18121746145428149": {
+      "newMediaId": "18039317834910833",
+      "postedAt": "2026-12-04T13:36:24.549Z"
     }
   },
   "failures": {
@@ -116,11 +120,6 @@
       "count": 1,
       "lastReason": "Video processing ended with ERROR: Error: Media upload has failed with error code 2207076",
       "lastAt": "2026-11-18T13:50:36.503Z"
-    },
-    "18121746145428149": {
-      "count": 1,
-      "lastReason": "Video processing ended with ERROR: Error: Media upload has failed with error code 2207076",
-      "lastAt": "2026-11-18T13:51:58.132Z"
     }
   },
   "pending": null,
