@@ -184,6 +184,10 @@
     "18093502345580627": {
       "newMediaId": "18127455487971862",
       "postedAt": "2026-12-14T06:36:39.627Z"
+    },
+    "18097968703561499": {
+      "newMediaId": "18662593210038437",
+      "postedAt": "2026-12-14T13:36:18.448Z"
     }
   },
   "failures": {
@@ -196,11 +200,6 @@
       "count": 1,
       "lastReason": "Could not download the old video (HTTP 500).",
       "lastAt": "2026-12-14T04:32:59.374Z"
-    },
-    "18097968703561499": {
-      "count": 1,
-      "lastReason": "Could not download the old video (HTTP 500).",
-      "lastAt": "2026-12-14T04:33:43.770Z"
     },
     "18071827519870501": {
       "count": 1,
