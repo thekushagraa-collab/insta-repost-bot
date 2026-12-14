@@ -187,6 +187,21 @@
       "count": 1,
       "lastReason": "Video processing ended with ERROR: Error: Media upload has failed with error code 2207076",
       "lastAt": "2026-11-18T13:49:44.956Z"
+    },
+    "18172918612326592": {
+      "count": 1,
+      "lastReason": "Could not download the old video (HTTP 500).",
+      "lastAt": "2026-12-14T04:32:59.374Z"
+    },
+    "18097968703561499": {
+      "count": 1,
+      "lastReason": "Could not download the old video (HTTP 500).",
+      "lastAt": "2026-12-14T04:33:43.770Z"
+    },
+    "18071827519870501": {
+      "count": 1,
+      "lastReason": "Could not download the old video (HTTP 500).",
+      "lastAt": "2026-12-14T04:34:26.000Z"
     }
   },
   "pending": null,
