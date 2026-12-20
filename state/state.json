@@ -228,6 +228,10 @@
     "18172918612326592": {
       "newMediaId": "18198948676402158",
       "postedAt": "2026-12-19T13:36:26.524Z"
+    },
+    "18071827519870501": {
+      "newMediaId": "18106401617059819",
+      "postedAt": "2026-12-20T04:36:11.931Z"
     }
   },
   "failures": {
@@ -235,11 +239,6 @@
       "count": 1,
       "lastReason": "Video processing ended with ERROR: Error: Media upload has failed with error code 2207076",
       "lastAt": "2026-11-18T13:49:44.956Z"
-    },
-    "18071827519870501": {
-      "count": 1,
-      "lastReason": "Could not download the old video (HTTP 500).",
-      "lastAt": "2026-12-14T04:34:26.000Z"
     },
     "17952218270957013": {
       "count": 1,
