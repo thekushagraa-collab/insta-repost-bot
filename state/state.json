@@ -256,15 +256,13 @@
     "18148577491336789": {
       "newMediaId": "18072528767620329",
       "postedAt": "2026-12-23T04:36:26.087Z"
-    }
-  },
-  "failures": {
+    },
     "17848660068471800": {
-      "count": 1,
-      "lastReason": "Video processing ended with ERROR: Error: Media upload has failed with error code 2207076",
-      "lastAt": "2026-11-18T13:49:44.956Z"
+      "newMediaId": "18125029429767124",
+      "postedAt": "2026-12-23T13:36:22.428Z"
     }
   },
+  "failures": {},
   "pending": null,
   "lastTokenRefreshAt": null,
   "deleted": {
